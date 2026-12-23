@@ -1,0 +1,30 @@
+{
+    "Juana": [
+        {
+            "fakt": "Mag keinen Fisch",
+            "datum": "unbekannt",
+            "themen": [
+                "allgemein"
+            ],
+            "quelle": "frueherer_eintrag"
+        },
+        {
+            "fakt": "Kevin will morgen Nudeln kochen",
+            "datum": "2026-11-21 17:33",
+            "themen": [
+                "essen",
+                "plaene",
+                "familie"
+            ],
+            "quelle": "gespraech"
+        }
+    ],
+    "Peter": [
+        {
+            "fakt": "trinkt abends gerne Tee",
+            "datum": "2026-11-21 17:59",
+            "themen": "Vorlieben",
+            "quelle": "handy_mikro"
+        }
+    ]
+}

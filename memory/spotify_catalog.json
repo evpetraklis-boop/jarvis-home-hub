@@ -1,0 +1,994 @@
+{
+  "artists": [
+    "AMHouse",
+    "Alex Warren",
+    "Beach House",
+    "Bleu Soleil",
+    "Broken",
+    "Clout",
+    "Damiano David",
+    "Dan Port",
+    "Deepest",
+    "Dominic Fike",
+    "Elephante",
+    "Ethel Cain",
+    "Fontaines D.C.",
+    "Francis Inferno Orchestra",
+    "Galantis",
+    "Grand Theft Auto VI",
+    "Harry Styles",
+    "Imael Angel",
+    "JIMRO!",
+    "Jocelyn Alice",
+    "Kygo",
+    "L.B. One",
+    "LUIZA",
+    "MOONLGHT",
+    "Maone",
+    "Marc E. Bassy",
+    "Mark Diaz",
+    "Mark Morrison",
+    "Maroon 5",
+    "Miguel",
+    "Minelli",
+    "Mr. Moon",
+    "Olivia Dean",
+    "Phil Collins",
+    "Phoebe Bridgers",
+    "Pierce Fulton",
+    "Planetopia",
+    "Post Malone",
+    "Quinn XCII",
+    "R3HAB",
+    "Reneé Rapp",
+    "S1RENA",
+    "Sam Fender",
+    "Sickick",
+    "Surreal AI",
+    "Taylor Mosley",
+    "The Backseat Lovers",
+    "The Blaze",
+    "The Script",
+    "Tove Lo",
+    "Trinix Remix",
+    "Two Door Cinema Club",
+    "Vacations",
+    "Wallows",
+    "Wolf Alice",
+    "Young the Giant",
+    "girl in red",
+    "kaeto"
+  ],
+  "playlists": {
+    "199tcd3FnlDKLea6oWvxZ3": {
+      "id": "199tcd3FnlDKLea6oWvxZ3",
+      "name": "Deep House",
+      "snapshot_id": "AAAAEaiW9QpdzUC9gpg4spZqPjC7xuFT",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "66u1CNbZfVU5q3co6vaX2d": {
+      "id": "66u1CNbZfVU5q3co6vaX2d",
+      "name": "Cocktailbar",
+      "snapshot_id": "AAAAhF5UgcbSK2BzMR9GhPbddhHcYzlm",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0mM5lnj47Sd7tPjT0NwsCh": {
+      "id": "0mM5lnj47Sd7tPjT0NwsCh",
+      "name": "ente",
+      "snapshot_id": "AAABlgTG5cKoFar+L87Rc8b+cCPfZHN5",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2Jc0amXy2IvLyTofJKgiYg": {
+      "id": "2Jc0amXy2IvLyTofJKgiYg",
+      "name": "ALL TIME BANGERS 👀🤙 - BEST SONGS IN HISTORY",
+      "snapshot_id": "AAAqtkHlfsxe5WRGYMEpJCG6WIXMtwK7",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3r6W1CqlPvUBZsfk2t3cPI": {
+      "id": "3r6W1CqlPvUBZsfk2t3cPI",
+      "name": "2014ish Proximity Classics",
+      "snapshot_id": "AAAAVeZZhwX4XIpEmWikMzILzYXAMNUk",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0QRtV9EK2XDEEPt8p8uIPT": {
+      "id": "0QRtV9EK2XDEEPt8p8uIPT",
+      "name": "Electro new",
+      "snapshot_id": "AAAABkw4ihLzMFnMjXR01o0WThprcird",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3ex3uWWu49IQxQoPeAuknZ": {
+      "id": "3ex3uWWu49IQxQoPeAuknZ",
+      "name": "Drostama MixTape",
+      "snapshot_id": "AAAAEUcnRgwHx+H7rMD7V2AwJ+A4v1CE",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "54itaB3ak7eMadwqcntA3d": {
+      "id": "54itaB3ak7eMadwqcntA3d",
+      "name": "New electro",
+      "snapshot_id": "AAAAA9bMdxtxu1nwKijGs5oXj6Fv+4h2",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "359H4ZEbYbCyer1iE9VDT0": {
+      "id": "359H4ZEbYbCyer1iE9VDT0",
+      "name": "Proximity-IYKYK",
+      "snapshot_id": "AAAAEI1O7bM34hZPY2M8qnTYTMjvF54o",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "77r3ALwaz1GN2KUvIr8oee": {
+      "id": "77r3ALwaz1GN2KUvIr8oee",
+      "name": "New sounds",
+      "snapshot_id": "AAAACkpwGqaB0Uz2AeZKaQ/lfLuE3uQ8",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "7eNqk8MP6tKUcIYZdbQ9d5": {
+      "id": "7eNqk8MP6tKUcIYZdbQ9d5",
+      "name": "🫶🏻",
+      "snapshot_id": "AAAChqn9LumJD4GK9bTPAnu+9UIspSYd",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "1CbLEmkeuc3k6aBrKnb849": {
+      "id": "1CbLEmkeuc3k6aBrKnb849",
+      "name": "Lofi House (Zara Musik)",
+      "snapshot_id": "AAAAwQ/+QMRx7o2ZYEXrew9p6iYc6ugx",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2GVn7dajGj7r92aVwnezXg": {
+      "id": "2GVn7dajGj7r92aVwnezXg",
+      "name": "Late Night Drives",
+      "snapshot_id": "AAABM19HKVJZIUrVGng/noyTp5wsEHbJ",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0oL8LB6jSccMkmLJqEPX5m": {
+      "id": "0oL8LB6jSccMkmLJqEPX5m",
+      "name": "That feeling",
+      "snapshot_id": "AAAAPQeYF09kENp/Pq197FlPDwKyVvzc",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2yZPVFOU4MJRm2Ifyg1zpJ": {
+      "id": "2yZPVFOU4MJRm2Ifyg1zpJ",
+      "name": "Golden Era",
+      "snapshot_id": "AAADJKrFVevassdb1PQssol5RKWhY969",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "5532iWsdUfvCt9YaJy7YfV": {
+      "id": "5532iWsdUfvCt9YaJy7YfV",
+      "name": "ULTRA x PROXIMITY",
+      "snapshot_id": "AAAB7ldoTisMRdVXSIiSg7L2LWi9Q36J",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0yXrw7sCnYYUm1mhKtGR6A": {
+      "id": "0yXrw7sCnYYUm1mhKtGR6A",
+      "name": "Proximity's Top 100 Tracks of 2023",
+      "snapshot_id": "AAAAjTD9/dWpuQCmWucjWl8ZvMrso59s",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3T7UPOjZRWkYkLRnMofIkX": {
+      "id": "3T7UPOjZRWkYkLRnMofIkX",
+      "name": "Drum & Bass Remixes 2026 ✨ The Best DnB",
+      "snapshot_id": "AAAHTJqq402HkKpSOX+Kf4HQD5kqddph",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "1QYf62j3cHOgfwTQaagnu6": {
+      "id": "1QYf62j3cHOgfwTQaagnu6",
+      "name": "Zz",
+      "snapshot_id": "AAAAOaJJIc3YpYPlR+kyYeRf7MOINtNV",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "5mfMZVUSxvdbc03S50lBVM": {
+      "id": "5mfMZVUSxvdbc03S50lBVM",
+      "name": "Proven to be Nice",
+      "snapshot_id": "AAAARv0zB/WB424Zmk+CwlBFskU6eOeh",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "1D4RExw9tQK2QnpJHOFj7c": {
+      "id": "1D4RExw9tQK2QnpJHOFj7c",
+      "name": "good vibes 💞",
+      "snapshot_id": "AAABuKOCtbRaZljDl/1BF3SAxAeGmqCl",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "45y8srjvK155XshbPUxff4": {
+      "id": "45y8srjvK155XshbPUxff4",
+      "name": "Bitofeverything",
+      "snapshot_id": "AAAAuD28tZ7ZY9daGUJlIo9qxxz9jLRw",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0IEpfBfSPlcTxGDyBvyHM3": {
+      "id": "0IEpfBfSPlcTxGDyBvyHM3",
+      "name": "EDM Gems",
+      "snapshot_id": "AAAAM5rUyKO2zV6F3jr2eyb4ssXhYfdz",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "4ngOtTml0OiGo017NGS0KI": {
+      "id": "4ngOtTml0OiGo017NGS0KI",
+      "name": "🎞️ 80‘s 🎞️",
+      "snapshot_id": "AAABIZnCVvc+bctpw8EJplxFjPT/DlJk",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3vyagbXlhz8APuUq6EznzK": {
+      "id": "3vyagbXlhz8APuUq6EznzK",
+      "name": "Europop stuff",
+      "snapshot_id": "AAAAI13TBGrDDvhhQ7cBF21AAHWsd9FL",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0v4nOagnZts6PhXZ1AcEIj": {
+      "id": "0v4nOagnZts6PhXZ1AcEIj",
+      "name": "Spotify, überrasch mich!",
+      "snapshot_id": "AAADAGKmrhvizsG5nnouzv/P23E213DJ",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "5wyuKK8ZKt7QG1kEpkPlrl": {
+      "id": "5wyuKK8ZKt7QG1kEpkPlrl",
+      "name": "New discovered beats",
+      "snapshot_id": "AAAADnNq5BkSUrgk3qvfrr2/DtodSO85",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0IGBgRo8P8ixmcc3n6qvug": {
+      "id": "0IGBgRo8P8ixmcc3n6qvug",
+      "name": "Repeat",
+      "snapshot_id": "AAAACabkwV2FI4afSMWE98JFAx4VgUk+",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "5vRgwOZrO5IulAbvK4RGaJ": {
+      "id": "5vRgwOZrO5IulAbvK4RGaJ",
+      "name": "Late night groove🎵🔥",
+      "snapshot_id": "AAACAUJMQhQOzhAG8wwy3JJNl/qx1gkm",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "4rlLibTpt0EzYQJ9uS7k3U": {
+      "id": "4rlLibTpt0EzYQJ9uS7k3U",
+      "name": "New beats",
+      "snapshot_id": "AAAAIQMO0e90FDDti1jPD/qrXgEB0eIF",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "7kySY7oIhf1HtrayYNNDsF": {
+      "id": "7kySY7oIhf1HtrayYNNDsF",
+      "name": "Hardest Bass Drops 2026🔥",
+      "snapshot_id": "AAAJiXcEUP8Ac5T8RDPrld58c2DjlTqL",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6Ummwp97WvACOWWMLHwH3X": {
+      "id": "6Ummwp97WvACOWWMLHwH3X",
+      "name": "Best Party  Pop EDM  2010- 2026 ",
+      "snapshot_id": "AAACpneMXrJP2dB243d4LDHz8mjPh1Rh",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2yg9QS9WGTySCvusaUFuLi": {
+      "id": "2yg9QS9WGTySCvusaUFuLi",
+      "name": "Feelin music",
+      "snapshot_id": "AAAAIqzUiUUMFHtY3/nHCxGL8p9hE5gG",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0cvVad4XizGbOS0vlwZYS5": {
+      "id": "0cvVad4XizGbOS0vlwZYS5",
+      "name": "EDM - Pop Remixes",
+      "snapshot_id": "AAAB9cbckiVK4sYSAcbhxwvc4TMKU9XS",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6xGLprv9fmlMgeAMpW0x51": {
+      "id": "6xGLprv9fmlMgeAMpW0x51",
+      "name": "Dance Fruits Music - dance music to workout, game & party to ",
+      "snapshot_id": "AAAPb3/V4PyvRTj99n/KPbjFnzrMtWQW",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "7KMiYdm3yoLPAa4gPzE5XX": {
+      "id": "7KMiYdm3yoLPAa4gPzE5XX",
+      "name": "Arbeit",
+      "snapshot_id": "AAAAVL7OgIL4Clv7JDDvdsK+H00uFtkt",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3900eJLbqKn0ZU0NtdTsme": {
+      "id": "3900eJLbqKn0ZU0NtdTsme",
+      "name": "Favoriten fürs Leben",
+      "snapshot_id": "AAAABhfFjSiXT/HIRfW7Vr0R0LCb+tRm",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0js5RDG0EuYf5CQc0RAlyE": {
+      "id": "0js5RDG0EuYf5CQc0RAlyE",
+      "name": "Best Remix",
+      "snapshot_id": "AAABCxlQYljUhWDyQ+JhWhY7HjLoJ86K",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "4rpO04GgTmMpLXYLmmdALz": {
+      "id": "4rpO04GgTmMpLXYLmmdALz",
+      "name": "Anime songs Deutsch",
+      "snapshot_id": "AAAANcxJZ924Os7a0N0ZiT+uH61Axr9t",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "4y0OcDmJiJvHkx32VGXw72": {
+      "id": "4y0OcDmJiJvHkx32VGXw72",
+      "name": "Meine Shazam-Titel",
+      "snapshot_id": "AAAAIXudG/zm4uXW/drtHKB7M7rgb6LW",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2f6tXtN0XesjONxicAzMIw": {
+      "id": "2f6tXtN0XesjONxicAzMIw",
+      "name": "2000s HITS Y2K THROWBACKS",
+      "snapshot_id": "AAAKu+CjgzHieH4XIo2q/JDQ6zQ8OSze",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3VEFRGe3APwGRl4eTpMS4x": {
+      "id": "3VEFRGe3APwGRl4eTpMS4x",
+      "name": "Proximity",
+      "snapshot_id": "AAAcNqnt24/lCH4Pi9dmJqyCTt453BCr",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "1UyTPSPYKiUW5ORxEo8xe8": {
+      "id": "1UyTPSPYKiUW5ORxEo8xe8",
+      "name": "Arbeiten",
+      "snapshot_id": "AAAAYy4DUwKWeqzUP6mhaVYTHfVdYjny",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6sSKCrc0BK9ODxhuRL3eCc": {
+      "id": "6sSKCrc0BK9ODxhuRL3eCc",
+      "name": "TrackID™",
+      "snapshot_id": "AAAAEznLpRHaS++uc3gYJ02T0UdruUxy",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0MzOoa6K5xItGpL4nawj0Z": {
+      "id": "0MzOoa6K5xItGpL4nawj0Z",
+      "name": "Radio-Favoriten",
+      "snapshot_id": "AAAAEnTMZAHgvXZCSdYWdTp5S+N4xIsl",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "1Ul2ye3I5Pg15kaX2RSdPw": {
+      "id": "1Ul2ye3I5Pg15kaX2RSdPw",
+      "name": "Hard drops",
+      "snapshot_id": "AAAAIWgjo4iqFr596cnnXz7kNdFYmTNG",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "07TCuOPozYQvLaoG6m04V7": {
+      "id": "07TCuOPozYQvLaoG6m04V7",
+      "name": "Weird/fun Songs",
+      "snapshot_id": "AAAANn4KkMfF+2v4W76uz8ts/ZQefbv4",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "4cl6NTsPXrP4JecpZ1hcUf": {
+      "id": "4cl6NTsPXrP4JecpZ1hcUf",
+      "name": "Pop with Bass 'n' Beats",
+      "snapshot_id": "AAAANqmpaVtMFVBYket7d4d0t+Fw5la8",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6tZFbVjx83IngztiU7z066": {
+      "id": "6tZFbVjx83IngztiU7z066",
+      "name": "Sing-along Pop",
+      "snapshot_id": "AAABz2m1vPyvWJKkdUGiy/aFRqBcVcN6",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0WInqOW4RrFoMdkVOixLzx": {
+      "id": "0WInqOW4RrFoMdkVOixLzx",
+      "name": "My pop",
+      "snapshot_id": "AAAA1YYcRqq3QVYgFRc7YkZAlcej5Bwp",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6SOuFp0Iqjq1tIvclbxlES": {
+      "id": "6SOuFp0Iqjq1tIvclbxlES",
+      "name": "Feels...kinda",
+      "snapshot_id": "AAAAJvi7d6yjJAS8LyDa7faXhapJRRF0",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2X5BPknxexv0e7DdDKUj0C": {
+      "id": "2X5BPknxexv0e7DdDKUj0C",
+      "name": "Deep House 2024 (deep house / chill house / chill deep house / chill dance music)",
+      "snapshot_id": "AAA+nCnSsZjRtFLORySGDBdX6wCEx07O",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "26QmVLjAfrGFI31GGrqsM2": {
+      "id": "26QmVLjAfrGFI31GGrqsM2",
+      "name": "TrackID™",
+      "snapshot_id": "AAAAHaxnsWgCLgrzC0EQQN46NQPIpQwQ",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "0zm25bUoLIFyOeFdAboIaq": {
+      "id": "0zm25bUoLIFyOeFdAboIaq",
+      "name": "A okay rap",
+      "snapshot_id": "AAAAE5cdLD967BUVoUNx6+84/y/UCQa8",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "2trf8nIDVesdfare4u2Bwq": {
+      "id": "2trf8nIDVesdfare4u2Bwq",
+      "name": "old",
+      "snapshot_id": "AAAAWifgABFG8efnvFqa1/U5b1qrFtY8",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "3vzuEGOTTGHbGJrTi8WCT5": {
+      "id": "3vzuEGOTTGHbGJrTi8WCT5",
+      "name": "remix`s &beats",
+      "snapshot_id": "AAAANjc6nyo3pBjcRLBT6GhHKvj1stFv",
+      "tracks_total": 0,
+      "track_keys": []
+    },
+    "6FVZLiebb9cVLgP98Hr2ss": {
+      "id": "6FVZLiebb9cVLgP98Hr2ss",
+      "name": "german songs",
+      "snapshot_id": "AAAAq3LpIDz2/ybUllLQQiGfHnhXWlfH",
+      "tracks_total": 0,
+      "track_keys": []
+    }
+  },
+  "tracks": [
+    {
+      "id": "1dQDKN7q8wx3iAXLYptBrJ",
+      "artist": "Dan Port",
+      "title": "Who Are You To Tell Me",
+      "album": "Who Are You To Tell Me",
+      "duration_sec": 139,
+      "sources": [
+        "Lieblingssongs",
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 28
+    },
+    {
+      "id": "7gtG45ieyQzKtNKobfLd49",
+      "artist": "Harry Styles",
+      "title": "American Girls",
+      "album": "Kiss All The Time. Disco, Occasionally.",
+      "duration_sec": 213,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "7MZHqgTVTnN6xZGYAcEEAf",
+      "artist": "Sam Fender, Olivia Dean",
+      "title": "Rein Me In (with Olivia Dean)",
+      "album": "Rein Me In (with Olivia Dean)",
+      "duration_sec": 339,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "5cIWkWH6xVdEllQ9ksuu2E",
+      "artist": "Two Door Cinema Club",
+      "title": "Sun",
+      "album": "Beacon",
+      "duration_sec": 187,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "4MKaJhJVzKodfibZRzu4OP",
+      "artist": "Francis Inferno Orchestra",
+      "title": "Harmony",
+      "album": "Where Will You Be Spending Eternity?",
+      "duration_sec": 314,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "4h3tY2zV4easaHEAbHVmgj",
+      "artist": "Tove Lo, Grand Theft Auto VI",
+      "title": "Blood In Your Eyes (from GTAVI: The Album)",
+      "album": "Blood In Your Eyes (from GTAVI: The Album)",
+      "duration_sec": 161,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "4lenL9PKf06lnhqiv4c0ds",
+      "artist": "Mark Diaz",
+      "title": "Vintage Intro XX",
+      "album": "Vintage Intro XX",
+      "duration_sec": 218,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "2yrQw5WdgYXfH78fy19lNj",
+      "artist": "Maone",
+      "title": "Sous Le Soleil",
+      "album": "Sous Le Soleil",
+      "duration_sec": 144,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "3oYqwfWUkJM8ZbDLxKhcm7",
+      "artist": "Broken",
+      "title": "Tokyo",
+      "album": "Tokyo",
+      "duration_sec": 142,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "6EuhBJTydNXXtqBQ32lag5",
+      "artist": "Trinix Remix",
+      "title": "Hip Hop",
+      "album": "Hip Hop",
+      "duration_sec": 175,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "6WEBwvsmpaoGxka0tSh5a7",
+      "artist": "Maroon 5",
+      "title": "Won't Go Home Without You",
+      "album": "It Won't Be Soon Before Long (International Version)",
+      "duration_sec": 231,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "1esZgaqm0YKN87CIP3orJ3",
+      "artist": "Minelli",
+      "title": "Rampampam",
+      "album": "Rampampam",
+      "duration_sec": 200,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "6Ole34qqbgkZ60IyrcVm7e",
+      "artist": "Post Malone, Mark Morrison, Sickick",
+      "title": "Cooped Up / Return Of The Mack",
+      "album": "Cooped Up / Return Of The Mack",
+      "duration_sec": 127,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "0g30Wsmd7yshS7762iWdVv",
+      "artist": "Deepest, AMHouse, Taylor Mosley",
+      "title": "Relax",
+      "album": "Relax",
+      "duration_sec": 159,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "69XsB8Q04dCvK691eUsmDF",
+      "artist": "Planetopia",
+      "title": "Run Away",
+      "album": "Run Away",
+      "duration_sec": 147,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "7B9zspndqbrSXXUwVNeTCe",
+      "artist": "Damiano David",
+      "title": "Born With a Broken Heart",
+      "album": "FUNNY little FEARS",
+      "duration_sec": 208,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "3STvuLxeL0HnHNfLDNTtpX",
+      "artist": "Surreal AI",
+      "title": "The House That Waited For Us",
+      "album": "The House That Waited For Us",
+      "duration_sec": 289,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "1NCuYqMc8hKMb4cpNTcJbD",
+      "artist": "Phil Collins",
+      "title": "Another Day in Paradise - 2016 Remaster",
+      "album": "...But Seriously (Deluxe Edition)",
+      "duration_sec": 322,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "7dtExF0t5o43Bc3mM2S7y8",
+      "artist": "L.B. One",
+      "title": "Pensando en Ti (Porque Te Vas)",
+      "album": "Pensando en Ti (Porque Te Vas)",
+      "duration_sec": 183,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "5Az8KU81g2aLBbJN67F2CI",
+      "artist": "Young the Giant",
+      "title": "Mind Over Matter",
+      "album": "Mind Over Matter",
+      "duration_sec": 244,
+      "sources": [
+        "Lieblingssongs"
+      ],
+      "frequency_score": 26
+    },
+    {
+      "id": "1ZgMsA55GIY7ICkQh5MILA",
+      "artist": "Beach House",
+      "title": "Space Song",
+      "album": "Depression Cherry",
+      "duration_sec": 320,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "4ohdD3RmVyy1LNrlHdDRdp",
+      "artist": "JIMRO!",
+      "title": "Chemical Light (Gravagerz REMIX)",
+      "album": "Chemical Light (Gravagerz REMIX)",
+      "duration_sec": 156,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "1LomCMl5wD3MPVlC6smUHe",
+      "artist": "Wolf Alice",
+      "title": "Don’t Delete The Kisses",
+      "album": "Visions Of A Life",
+      "duration_sec": 275,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "53P4EB1vrnPigLlnSosD69",
+      "artist": "S1RENA",
+      "title": "NEUANFANG",
+      "album": "NEUANFANG",
+      "duration_sec": 163,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "0nsIevK1SeDfZzDOi6Si75",
+      "artist": "Ethel Cain",
+      "title": "Crush",
+      "album": "Inbred",
+      "duration_sec": 204,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "5zMxLq47V3Gr0LlFvxiFXS",
+      "artist": "The Backseat Lovers",
+      "title": "Growing/Dying",
+      "album": "Waiting to Spill",
+      "duration_sec": 212,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6X3w4X5RFhl6tuMmOSrUnA",
+      "artist": "MOONLGHT, Mr. Moon",
+      "title": "2AM",
+      "album": "2AM",
+      "duration_sec": 129,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "7xWvRVssTTECvWCDNgCzSH",
+      "artist": "Bleu Soleil, LUIZA",
+      "title": "Soleil Bleu",
+      "album": "Soleil Bleu",
+      "duration_sec": 246,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "0VWfG35i4baw8AbN9hvYpS",
+      "artist": "The Blaze",
+      "title": "EYES",
+      "album": "JUNGLE",
+      "duration_sec": 212,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6dhv7QzgF9eR82hztTYk3Y",
+      "artist": "Pierce Fulton",
+      "title": "Kuaga (Lost Time) - Radio Edit",
+      "album": "Introducing Pierce Fulton (Deluxe Version)",
+      "duration_sec": 177,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "5naar7XewEOAjOywIp6Jjq",
+      "artist": "Wallows",
+      "title": "Remember When",
+      "album": "Nothing Happens",
+      "duration_sec": 155,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "3kQmcD1XU29nSMrS7kgsWm",
+      "artist": "Fontaines D.C.",
+      "title": "In The Modern World",
+      "album": "Romance",
+      "duration_sec": 266,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "0fWAur92emYaJruxzQW5TC",
+      "artist": "Imael Angel",
+      "title": "I'M STILL HERE",
+      "album": "I'M STILL HERE",
+      "duration_sec": 163,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "0JIMT9gzLIIz0esKLyjbKf",
+      "artist": "Vacations",
+      "title": "Telephones",
+      "album": "Changes",
+      "duration_sec": 212,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6skUuqrKMQIjjo75hWGAvQ",
+      "artist": "Reneé Rapp",
+      "title": "Snow Angel",
+      "album": "Snow Angel",
+      "duration_sec": 215,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "1kwsuHJ6UvjAL8Y9ItyeS2",
+      "artist": "Galantis, Elephante",
+      "title": "Help - Elephante Remix",
+      "album": "Galantis Remixes EP",
+      "duration_sec": 272,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "49kjlZP49LMD1MrrcvXDET",
+      "artist": "The Script",
+      "title": "For the First Time",
+      "album": "Science & Faith",
+      "duration_sec": 252,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "7AlZkwoFkLHYuDrBJvlVxL",
+      "artist": "Clout",
+      "title": "Save Me",
+      "album": "Save Me",
+      "duration_sec": 250,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6xTU6B6nFwKKTSZ9ySXS80",
+      "artist": "Kygo, Miguel",
+      "title": "Remind Me to Forget",
+      "album": "Kids in Love",
+      "duration_sec": 217,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "2CyQotELTB7Vkp0mLWC529",
+      "artist": "R3HAB, Jocelyn Alice",
+      "title": "Radio Silence",
+      "album": "The Wave",
+      "duration_sec": 138,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6VzcQuzTNTMFnJ6rBSaLH9",
+      "artist": "Harry Styles",
+      "title": "Fine Line",
+      "album": "Fine Line",
+      "duration_sec": 377,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6NKpABplN96GP3pfWsNpJS",
+      "artist": "Imael Angel",
+      "title": "OLDD MEG MAGAD",
+      "album": "OLDD MEG MAGAD",
+      "duration_sec": 205,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "0pJW1Xw3aY4Eh6k5iuBkfI",
+      "artist": "Phoebe Bridgers",
+      "title": "I Know The End",
+      "album": "Punisher",
+      "duration_sec": 344,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "6wHpLMmp98aHcV8L1JFrj8",
+      "artist": "Alex Warren",
+      "title": "Eternity",
+      "album": "You'll Be Alright, Kid",
+      "duration_sec": 189,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "4YEO6mWhEWenkXqbLL0ZIy",
+      "artist": "kaeto",
+      "title": "U R MINE",
+      "album": "U R MINE",
+      "duration_sec": 191,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "4r1AqGpB9YrXV2ivcrqfJY",
+      "artist": "girl in red",
+      "title": ".",
+      "album": "if i could make it go quiet",
+      "duration_sec": 166,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "4CxmynXhw78QefruycvxG8",
+      "artist": "Quinn XCII, Marc E. Bassy",
+      "title": "Coffee (feat. Marc E. Bassy)",
+      "album": "A Letter To My Younger Self",
+      "duration_sec": 180,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    },
+    {
+      "id": "7yNf9YjeO5JXUE3JEBgnYc",
+      "artist": "Dominic Fike",
+      "title": "Babydoll",
+      "album": "Don't Forget About Me, Demos",
+      "duration_sec": 97,
+      "sources": [
+        "Kuerzlich gehoert"
+      ],
+      "frequency_score": 1
+    }
+  ]
+}

@@ -1,0 +1,325 @@
+﻿<!DOCTYPE html><html lang="de"><head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0"/>
+<meta name="theme-color" content="#0f172a"/>
+<link rel="manifest" href="/manifest.json"/>
+<link rel="icon" href="/icon.svg" type="image/svg+xml"/>
+<title>JARVIS // HOME HUB</title>
+<style>
+:root{
+  --bg:#070c12;--panel:#0f1724;--panel2:#131d2e;--border:#1e2d45;
+  --accent:#38bdf8;--accent-glow:rgba(56,189,248,.16);--green:#22c55e;--red:#ef4444;
+  --text:#e2e8f0;--muted:#94a3b8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(circle at top,#0d1b2a 0%,var(--bg) 55%);color:var(--text);font-family:system-ui,-apple-system,sans-serif;min-height:100vh}
+.topbar{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 16px;background:rgba(15,23,36,.88);border-bottom:1px solid var(--border);backdrop-filter:blur(10px);position:sticky;top:0;z-index:20;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.08em;color:var(--accent);font-size:1.05rem}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
+.status-pills{display:flex;gap:8px;flex-wrap:wrap;font-size:.78rem;color:var(--muted)}
+.pill{padding:4px 10px;border-radius:999px;background:var(--panel2);border:1px solid var(--border)}
+.layout{max-width:1240px;margin:0 auto;padding:14px;display:grid;grid-template-columns:220px 1fr;gap:16px}
+@media(max-width:860px){.layout{grid-template-columns:1fr;padding:10px}}
+.sidebar{display:flex;flex-direction:column;gap:8px}
+@media(max-width:860px){.sidebar{flex-direction:row;overflow-x:auto;padding-bottom:4px}}
+.nav-btn{display:flex;align-items:center;gap:10px;padding:11px 14px;border-radius:12px;border:1px solid var(--border);background:var(--panel);color:var(--muted);cursor:pointer;font-weight:600;white-space:nowrap;transition:.15s}
+.nav-btn.active{border-color:var(--accent);background:var(--accent-glow);color:var(--accent)}
+.card{background:rgba(15,23,36,.92);border:1px solid var(--border);border-radius:16px;padding:16px;margin-bottom:14px;box-shadow:0 8px 24px rgba(0,0,0,.28)}
+.card-title{font-size:.76rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+.controls{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px}
+@media(max-width:640px){.controls{grid-template-columns:1fr}}
+.btn-main{padding:14px;border-radius:12px;border:none;font-size:.95rem;font-weight:700;background:var(--accent);color:#04101a;cursor:pointer;text-align:center}
+.btn-main.rec{background:var(--red);color:#fff}
+.btn-passive{padding:14px;border-radius:12px;border:1px solid var(--border);background:var(--panel2);color:var(--text);font-size:.95rem;font-weight:700;cursor:pointer}
+.btn-passive.on{border-color:var(--green);background:rgba(34,197,94,.16);color:#86efac}
+.btn-upload{display:flex;align-items:center;justify-content:center;padding:14px;border-radius:12px;border:1px dashed var(--accent);background:transparent;color:var(--accent);font-weight:700;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.chip{padding:7px 12px;border-radius:999px;border:1px solid var(--border);background:#0b121e;color:var(--text);cursor:pointer;font-size:.86rem}
+.chip.active{border-color:var(--accent);background:var(--accent-glow);color:var(--accent);font-weight:700}
+input,textarea{width:100%;background:#0b121e;color:var(--text);border:1px solid var(--border);border-radius:10px;padding:10px 12px;margin-top:6px;font-family:inherit}
+textarea{min-height:74px;resize:vertical}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>*{flex:1 1 180px}
+.ai-bar{background:#0b121e;border:1px solid var(--border);border-left:3px solid var(--accent);border-radius:10px;padding:8px 12px;font-size:.84rem;color:#cbd5e1;margin:8px 0}
+.submit-btn{margin-top:12px;width:100%;padding:13px;border-radius:12px;border:none;background:var(--green);color:#05200f;font-weight:800;font-size:.96rem;cursor:pointer}
+.sec-btn{padding:6px 11px;border-radius:8px;border:1px solid var(--border);background:#0b121e;color:var(--text);cursor:pointer;font-size:.82rem}
+.del-btn{padding:6px 11px;border-radius:8px;border:1px solid #7f1d1d;background:rgba(239,68,68,.15);color:#fca5a5;cursor:pointer;font-size:.82rem}
+audio{width:100%;margin:8px 0;height:38px}
+.vp-pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:#0b121e;border:1px solid var(--border);font-size:.82rem;margin:4px 4px 0 0}
+.vp-pill button{background:none;border:none;color:#fca5a5;cursor:pointer;padding:0;font-weight:700}
+.fact,.event-row{border-top:1px solid var(--border);padding:9px 0;font-size:.9rem}.fact:first-child,.event-row:first-child{border-top:none}
+.hidden{display:none}
+.status-msg{margin-top:10px;font-size:.85rem;color:var(--muted)}
+.status-msg.err{color:#fca5a5}
+.vault-box{border:1px dashed #475569;border-radius:12px;padding:24px;text-align:center;color:var(--muted)}
+</style></head><body>
+
+<div class="topbar">
+  <div class="brand"><span class="dot"></span> JARVIS // HOME HUB</div>
+  <div class="status-pills">
+    <span class="pill" id="pillClips">Clips: 0</span>
+    <span class="pill">AI: Lokal (Ollama + Whisper)</span>
+    <span class="pill" id="pillPassive">Passiv: AUS</span>
+  </div>
+</div>
+
+<div class="layout">
+  <div class="sidebar">
+    <button class="nav-btn active" data-tab="audio" onclick="switchTab('audio')">Audio & Clips</button>
+    <button class="nav-btn" data-tab="events" onclick="switchTab('events')">Termine</button>
+    <button class="nav-btn" data-tab="media" onclick="switchTab('media')">Medien & NAS</button>
+    <button class="nav-btn" data-tab="vault" onclick="switchTab('vault')">Tresor</button>
+    <button class="nav-btn" data-tab="memory" onclick="switchTab('memory')">Gedächtnis</button>
+  </div>
+
+  <div>
+    <div id="tab-audio">
+      <div class="card">
+        <div class="card-title"><span>Sprach-Erfassung</span><span style="font-size:.72rem;color:#38bdf8;">Handy: Menü → Zum Startbildschirm</span></div>
+        <div class="controls">
+          <button id="recBtn" class="btn-main">Live-Aufnahme</button>
+          <button id="passiveBtn" class="btn-passive">Passiv mithören: AUS</button>
+          <label class="btn-upload">Datei hochladen<input id="fileInput" type="file" accept="audio/*" style="display:none"/></label>
+        </div>
+        <div id="recInfo" class="status-msg">Bereit.</div>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Personen & Stimmprofile</div>
+        <div class="row"><input id="newPerson" placeholder="Name (z. B. Piwi)" style="margin-top:0"/><button class="sec-btn" style="flex:0 0 auto;padding:10px 16px" onclick="addPerson()">+ Hinzufügen</button></div>
+        <div id="voiceprintsBox" style="margin-top:8px;"></div>
+      </div>
+
+      <div class="card-title" style="padding-inline:4px;">Offene Clips (Relevanter Ausschnitt)</div>
+      <div id="clipsContainer"></div>
+    </div>
+
+    <div id="tab-events" class="hidden">
+      <div class="card">
+        <div class="card-title">Neuer Termin</div>
+        <div class="row">
+          <input id="evTitle" placeholder="Titel"/>
+          <input id="evDate" type="datetime-local"/>
+        </div>
+        <input id="evNotes" placeholder="Notiz / Kontext"/>
+        <button class="submit-btn" onclick="addEvent()">Termin speichern</button>
+      </div>
+      <div class="card"><div class="card-title">Geplante Termine</div><div id="eventsContainer"></div></div>
+    </div>
+
+    <div id="tab-media" class="hidden">
+      <div class="card">
+        <div class="card-title">Medien, Streaming, Spiele & NAS</div>
+        <p style="color:#94a3b8;margin:0;font-size:.92rem;">Hier koppeln wir im nächsten Schritt deine NAS-Freigaben (Jellyfin, Navidrome, Kiwix-Offline-Wikipedia, Sunshine/Moonlight).</p>
+      </div>
+    </div>
+
+    <div id="tab-vault" class="hidden">
+      <div class="card">
+        <div class="card-title">Sensibler Tresor (vom KI-Gedächtnis getrennt)</div>
+        <div class="vault-box">Gesperrt · Passwörter, Zugänge und vertrauliche Dokumente werden hier niemals in KI-Prompts eingemischt.</div>
+      </div>
+    </div>
+
+    <div id="tab-memory" class="hidden">
+      <div class="card"><div class="card-title">Gespeichertes Gedächtnis</div><div id="factsContainer"></div></div>
+    </div>
+  </div>
+</div>
+
+<script>
+const SITUATIONS=["Ernst","Sarkasmus/Witz","Alltag","Streit/Problem","Plan/Idee"],INFO_TYPES=["Vorliebe","Abneigung","Gesprächsthema","Aufgabe","Termin","Unwichtig"],WEIGHTS=["hoch","mittel","niedrig"];
+let state={people:[],voiceprints:[],open_clips:[],recent_facts:[],events:[]},selections={},mediaRecorder=null,audioChunks=[],passiveTimer=null,passiveOn=false;
+
+function switchTab(name){
+  for(const t of ["audio","events","media","vault","memory"]){
+    document.getElementById("tab-"+t).classList.toggle("hidden",t!==name);
+    document.querySelector(`.nav-btn[data-tab="${t}"]`).classList.toggle("active",t===name);
+  }
+}
+function setInfo(msg,isErr=false){const el=document.getElementById("recInfo");el.className="status-msg"+(isErr?" err":"");el.textContent=msg}
+function esc(s){return (s||"").replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;").replaceAll('"',"&quot;")}
+
+async function loadState(){
+  try{
+    const r=await fetch("/api/state");if(!r.ok)throw new Error("HTTP "+r.status);
+    state=await r.json();
+    document.getElementById("pillClips").textContent="Clips: "+state.open_clips.length;
+    renderVoiceprints();renderClips();renderFacts();renderEvents();
+  }catch(e){setInfo("Fehler beim Laden: "+e.message,true)}
+}
+
+function renderVoiceprints(){
+  const el=document.getElementById("voiceprintsBox");
+  const vps=state.voiceprints||[];
+  el.innerHTML=vps.length
+    ? '<span style="font-size:.8rem;color:#94a3b8;">Aktiv: </span>'+vps.map(n=>`<span class="vp-pill">${esc(n)}<button onclick="deleteVoiceprint('${esc(n)}')">×</button></span>`).join("")
+    : '<span style="font-size:.8rem;color:#94a3b8;">Noch keine Stimmprofile – werden beim „Senden & lernen“ angelegt.</span>';
+}
+
+function getSel(clip){
+  if(!selections[clip.id]){
+    const names=state.people.map(p=>p.name);
+    const guess=clip.ai_guess_speaker&&names.includes(clip.ai_guess_speaker)?clip.ai_guess_speaker:(names[0]||"Unbekannt");
+    selections[clip.id]={
+      speaker:guess,
+      situation:SITUATIONS.includes(clip.ai_guess_situation)?clip.ai_guess_situation:"Alltag",
+      info_type:INFO_TYPES.includes(clip.ai_guess_info_type)?clip.ai_guess_info_type:"Gesprächsthema",
+      weight:WEIGHTS.includes(clip.ai_guess_weight)?clip.ai_guess_weight:"mittel",
+      enrollVoice:true
+    };
+  }
+  return selections[clip.id];
+}
+function setSel(id,k,v){const c=state.open_clips.find(x=>x.id===id);getSel(c)[k]=v;renderClips()}
+function chips(clip,k,opts,cur){return opts.map(o=>`<button class="chip ${o===cur?'active':''}" onclick="setSel(${clip.id},'${k}','${o}')">${o}</button>`).join("")}
+
+function renderClips(){
+  const el=document.getElementById("clipsContainer");
+  if(!state.open_clips.length){el.innerHTML='<div class="card" style="color:#94a3b8;">Keine offenen Clips. Starte eine Aufnahme oder schalte „Passiv mithören“ an.</div>';return}
+  const names=state.people.map(p=>p.name);
+  el.innerHTML=state.open_clips.map(c=>{
+    const s=getSel(c), pct=Math.round((c.ai_speaker_score||0)*100);
+    return `<div class="card">
+      <div class="row" style="justify-content:space-between;align-items:center;">
+        <div><strong>Clip #${c.id}</strong> · <span style="color:#94a3b8;font-size:.84rem;">${c.created_at} (${c.source})</span></div>
+        <div style="flex:0 0 auto;display:flex;gap:6px;">
+          <button class="sec-btn" onclick="retranscribe(${c.id})">Neu analysieren</button>
+          <button class="del-btn" onclick="deleteClip(${c.id})">Löschen</button>
+        </div>
+      </div>
+      <div class="ai-bar">Stimm-Match: <strong>${esc(c.ai_guess_speaker||'Unbekannt')}</strong> (${pct}%) · Ausschnitt aktiv · ${esc(c.ai_engine||'lokal')}</div>
+      <audio controls preload="metadata" src="/audio/${c.file_path}"></audio>
+      <div class="row">
+        <input id="title_${c.id}" value="${esc(c.title)}" placeholder="Titel"/>
+        <input id="tags_${c.id}" value="${esc(c.tags)}" placeholder="Tags"/>
+      </div>
+      <textarea id="tr_${c.id}" placeholder="Transkript…">${esc(c.transcript)}</textarea>
+      <button class="sec-btn" style="margin-top:6px" onclick="saveClipMeta(${c.id})">Text & Tags sichern</button>
+      <div class="card-title" style="margin:12px 0 2px;">Wer hat das gesagt?</div>
+      <div class="chips">${chips(c,'speaker',names,s.speaker)}</div>
+      <label style="display:flex;align-items:center;gap:8px;margin-top:8px;font-size:.84rem;color:#cbd5e1;">
+        <input type="checkbox" style="width:auto;margin:0;" ${s.enrollVoice?'checked':''} onchange="getSel(state.open_clips.find(x=>x.id===${c.id})).enrollVoice=this.checked"/>
+        Stimmprofil mit diesem Ausschnitt weiter trainieren
+      </label>
+      <div class="card-title" style="margin:10px 0 2px;">Situation</div><div class="chips">${chips(c,'situation',SITUATIONS,s.situation)}</div>
+      <div class="card-title" style="margin:10px 0 2px;">Info-Art</div><div class="chips">${chips(c,'info_type',INFO_TYPES,s.info_type)}</div>
+      <div class="card-title" style="margin:10px 0 2px;">Gewicht</div><div class="chips">${chips(c,'weight',WEIGHTS,s.weight)}</div>
+      <input id="stmt_${c.id}" value="${esc(c.ai_summary)}" placeholder="Zusammenfassung für das Gedächtnis"/>
+      <button class="submit-btn" onclick="submitReview(${c.id})">Senden & lernen</button>
+    </div>`;
+  }).join("");
+}
+
+function renderFacts(){
+  const el=document.getElementById("factsContainer");
+  el.innerHTML=state.recent_facts.length?state.recent_facts.map(f=>`<div class="fact"><strong>${esc(f.speaker_name)}</strong> · ${esc(f.situation)} · ${esc(f.info_type)} · <em>${esc(f.weight)} (${f.relevance_score}%)</em><br/><span style="color:#94a3b8;">${esc(f.statement||'')}</span></div>`).join(""):`<div style="color:#94a3b8;">Noch nichts gespeichert.</div>`;
+}
+function renderEvents(){
+  const el=document.getElementById("eventsContainer");
+  el.innerHTML=state.events?.length?state.events.map(e=>`<div class="event-row"><strong>${esc(e.title)}</strong> · <span style="color:#38bdf8">${esc(e.event_date)}</span><br/><span style="color:#94a3b8;">${esc(e.notes||'')}</span></div>`).join(""):`<div style="color:#94a3b8;">Keine Termine hinterlegt.</div>`;
+}
+
+async function uploadBlob(blob,filename,source){
+  try{
+    const fd=new FormData();fd.append("file",blob,filename);fd.append("source",source);
+    if(source!=="handy_passiv") setInfo("Analysiere & schneide relevanten Ausschnitt…");
+    const r=await fetch("/api/upload-audio",{method:"POST",body:fd});
+    if(!r.ok)throw new Error("Upload HTTP "+r.status);
+    const data=await r.json();
+    if(!data.skipped){setInfo("Clip analysiert & eingereiht!");await loadState();}
+  }catch(e){setInfo("Upload-Fehler: "+e.message,true)}
+}
+
+async function startSinglePassiveChunk(){
+  if(!passiveOn) return;
+  try{
+    const st=await navigator.mediaDevices.getUserMedia({audio:true});
+    const mr=new MediaRecorder(st);
+    const chunks=[];
+    mr.ondataavailable=e=>{if(e.data.size>0)chunks.push(e.data)};
+    mr.onstop=async()=>{
+      st.getTracks().forEach(t=>t.stop());
+      if(chunks.length>0 && passiveOn) await uploadBlob(new Blob(chunks,{type:"audio/webm"}),"passiv.webm","handy_passiv");
+    };
+    mr.start();
+    setTimeout(()=>{if(mr.state!=="inactive") mr.stop();},7500);
+  }catch(e){
+    passiveOn=false;
+    updatePassiveUI();
+    setInfo("Mikrofon blockiert (HTTPS prüfen): "+e.message,true);
+  }
+}
+function updatePassiveUI(){
+  const b=document.getElementById("passiveBtn");
+  b.classList.toggle("on",passiveOn);
+  b.textContent=passiveOn?"Passiv mithören: AN":"Passiv mithören: AUS";
+  document.getElementById("pillPassive").textContent="Passiv: "+(passiveOn?"AN":"AUS");
+}
+document.getElementById("passiveBtn").addEventListener("click",()=>{
+  passiveOn=!passiveOn;
+  updatePassiveUI();
+  if(passiveOn){
+    setInfo("Passives Mithören aktiv – relevante Ausschnitte landen unten.");
+    startSinglePassiveChunk();
+    passiveTimer=setInterval(startSinglePassiveChunk,8500);
+  }else{
+    clearInterval(passiveTimer);
+    setInfo("Passives Mithören gestoppt.");
+  }
+});
+
+async function saveClipMeta(id){
+  const r=await fetch("/api/clips/"+id,{method:"PATCH",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+    title:document.getElementById("title_"+id).value.trim(),
+    tags:document.getElementById("tags_"+id).value.trim(),
+    transcript:document.getElementById("tr_"+id).value
+  })});
+  if(r.ok){setInfo("Clip #"+id+" gespeichert.");await loadState();}
+}
+async function retranscribe(id){
+  setInfo("Schneide & analysiere Clip #"+id+"…");
+  const r=await fetch("/api/clips/"+id+"/transcribe",{method:"POST"});
+  if(r.ok){delete selections[id];setInfo("Clip #"+id+" aktualisiert.");await loadState();}
+}
+async function deleteVoiceprint(name){
+  const r=await fetch("/api/voiceprints/"+encodeURIComponent(name),{method:"DELETE"});
+  if(r.ok){setInfo("Profil "+name+" gelöscht.");await loadState();}
+}
+async function deleteClip(id){
+  const r=await fetch("/api/clips/"+id,{method:"DELETE"});
+  if(r.ok){delete selections[id];setInfo("Clip #"+id+" gelöscht.");await loadState();}
+}
+async function submitReview(id){
+  const clip=state.open_clips.find(x=>x.id===id), s=getSel(clip);
+  const statement=(document.getElementById("stmt_"+id)?.value.trim())||(document.getElementById("tr_"+id)?.value.trim())||"";
+  const r=await fetch("/api/review",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
+    clip_id:id,speaker_name:s.speaker,situation:s.situation,info_type:s.info_type,weight:s.weight,statement,enroll_voice:s.enrollVoice
+  })});
+  if(r.ok){delete selections[id];setInfo("Gelernt & Stimmprofil aktualisiert!");await loadState();}
+}
+async function addPerson(){
+  const i=document.getElementById("newPerson");if(!i.value.trim())return;
+  const r=await fetch("/api/people",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({name:i.value.trim()})});
+  if(r.ok){i.value="";await loadState();}
+}
+async function addEvent(){
+  const title=document.getElementById("evTitle").value.trim(), event_date=document.getElementById("evDate").value.trim(), notes=document.getElementById("evNotes").value.trim();
+  if(!title||!event_date)return;
+  const r=await fetch("/api/events",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({title,event_date,notes})});
+  if(r.ok){document.getElementById("evTitle").value="";document.getElementById("evNotes").value="";await loadState();}
+}
+document.getElementById("fileInput").addEventListener("change",async e=>{const f=e.target.files[0];if(!f)return;await uploadBlob(f,f.name,"handy_upload");e.target.value=""});
+document.getElementById("recBtn").addEventListener("click",async()=>{
+  const b=document.getElementById("recBtn");
+  try{
+    if(!mediaRecorder||mediaRecorder.state==="inactive"){
+      const st=await navigator.mediaDevices.getUserMedia({audio:true});audioChunks=[];
+      mediaRecorder=new MediaRecorder(st);
+      mediaRecorder.ondataavailable=e=>audioChunks.push(e.data);
+      mediaRecorder.onstop=async()=>{st.getTracks().forEach(t=>t.stop());await uploadBlob(new Blob(audioChunks,{type:"audio/webm"}),"handy.webm","handy_live")};
+      mediaRecorder.start();b.classList.add("rec");b.textContent="Stoppen & senden";setInfo("Aufnahme läuft…");
+    }else{mediaRecorder.stop();b.classList.remove("rec");b.textContent="Live-Aufnahme"}
+  }catch(e){setInfo(e.message,true)}
+});
+loadState();
+</script></body></html>
